@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram version="1" name="spot_club">
+	<entities>
+		<data-source id="sqlite_jdbc-1a26e8bf732-2faea69f3c12d5e">
+			<entity id="1" name="bookings" fq-name="bookings"/>
+			<entity id="2" name="classes" fq-name="classes"/>
+			<entity id="3" name="members" fq-name="members"/>
+			<entity id="4" name="payments" fq-name="payments"/>
+			<entity id="5" name="sqlean_define" fq-name="sqlean_define"/>
+			<entity id="6" name="trainers" fq-name="trainers"/>
+		</data-source>
+	</entities>
+	<relations>
+		<relation name="FK_bookings_classes" fq-name="bookings.FK_bookings_classes" type="fk" pk-ref="2" fk-ref="1"/>
+		<relation name="FK_bookings_members_2" fq-name="bookings.FK_bookings_members_2" type="fk" pk-ref="3" fk-ref="1"/>
+		<relation name="FK_payments_members" fq-name="payments.FK_payments_members" type="fk" pk-ref="3" fk-ref="4"/>
+		<relation name="FK_classes_trainers" fq-name="classes.FK_classes_trainers" type="fk" pk-ref="6" fk-ref="2"/>
+	</relations>
+</diagram>
